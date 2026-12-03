@@ -1,0 +1,67 @@
+body {
+    background-color: #f1f4f9;
+    font-family: Arial, sans-serif;
+}
+
+.main-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #23466d;
+    font-weight: bold;
+}
+
+h5 {
+    color: #34516e;
+    margin-bottom: 15px;
+}
+
+.form-control {
+    padding: 10px;
+    border-radius: 7px;
+}
+
+.btn {
+    padding: 11px;
+    border-radius: 7px;
+}
+
+.students-box,
+.report-box {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.student-item {
+    padding: 12px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    margin-bottom: 10px;
+}
+
+.report-box {
+    line-height: 2;
+}
+
+.report-box li {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 576px) {
+
+    .main-box {
+        padding: 18px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+}
